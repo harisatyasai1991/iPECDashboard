@@ -1,0 +1,100 @@
+{
+  "summary": {
+    "tests_run": 15,
+    "tests_passed": 15,
+    "success_rate": 100.0,
+    "timestamp": "2025-12-21T11:16:02.934733"
+  },
+  "results": [
+    {
+      "test_name": "Admin Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.265016"
+    },
+    {
+      "test_name": "Get Phases",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.299493"
+    },
+    {
+      "test_name": "Create Phase",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.337239"
+    },
+    {
+      "test_name": "Delete Phase",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.374446"
+    },
+    {
+      "test_name": "Get Substations",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.407176"
+    },
+    {
+      "test_name": "Create Substation",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.449786"
+    },
+    {
+      "test_name": "Delete Substation",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.528044"
+    },
+    {
+      "test_name": "Get Stages",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.566195"
+    },
+    {
+      "test_name": "Get Activities",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.600044"
+    },
+    {
+      "test_name": "Get Progress",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.640702"
+    },
+    {
+      "test_name": "Get Dashboard Analytics",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.680167"
+    },
+    {
+      "test_name": "Excel Export",
+      "success": true,
+      "details": "Status: 200, Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, Size: 29620 bytes",
+      "timestamp": "2025-12-21T11:16:02.769962"
+    },
+    {
+      "test_name": "Get Substations for Lock Test",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.809529"
+    },
+    {
+      "test_name": "Lock Substation",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.895976"
+    },
+    {
+      "test_name": "Unlock Substation",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-21T11:16:02.933948"
+    }
+  ]
+}
